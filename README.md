@@ -1,5 +1,7 @@
 # ZipVanePreview
 
+[![CI](https://github.com/Fyp111/ZipVanePreview/actions/workflows/ci.yml/badge.svg)](https://github.com/Fyp111/ZipVanePreview/actions/workflows/ci.yml)
+
 文件预览框架：核心模块把文件字节转换为可渲染模型，UI 模块负责 SwiftUI 展示。
 
 ## 定位（先看这里）

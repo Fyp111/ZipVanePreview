@@ -17,7 +17,7 @@ let package = Package(
         // 多语言运行时：预览文案（类型名、元数据标签、提示）走 L10n 表。
         .package(url: "https://github.com/Fyp111/ZipVaneL10n.git", from: "0.1.0"),
         // 文件类型知识与格式化：ZipVaneFoundation（不再链接引擎底座 CUnrar/CZlib）。
-        .package(url: "https://github.com/Fyp111/ZipVaneCore.git", from: "0.1.0"),
+        .package(url: "https://github.com/Fyp111/ZipVaneCore.git", from: "0.1.1"),
         // 主题色板的唯一来源（品牌色 / 卡片 / 页面底色）。
         .package(url: "https://github.com/Fyp111/ZipVaneTheme.git", from: "0.1.0")
     ],
