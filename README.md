@@ -11,7 +11,7 @@
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/fuyunpeng/ZipVanePreview.git", from: "0.1.0")
+    .package(url: "https://github.com/Fyp111/ZipVanePreview.git", from: "0.1.0")
 ]
 ```
 
